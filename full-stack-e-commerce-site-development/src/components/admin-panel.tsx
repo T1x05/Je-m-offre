@@ -74,7 +74,6 @@ export function AdminPanel() {
                   <label className="mt-7 block text-[10px] font-bold uppercase tracking-[0.13em]">Mot de passe</label>
                   <div className="mt-2 flex border border-[#d5d1c8] focus-within:border-[#1b1b19]"><input autoFocus required type={showPassword ? "text" : "password"} value={password} onChange={(event) => setPassword(event.target.value)} className="min-w-0 flex-1 bg-transparent px-4 py-3.5 text-sm outline-none" placeholder="Votre mot de passe" /><button type="button" onClick={() => setShowPassword((value) => !value)} className="grid w-12 place-items-center text-[#777269]" aria-label={showPassword ? "Masquer" : "Afficher"}>{showPassword ? <EyeOff size={16} /> : <Eye size={16} />}</button></div>
                   <button type="submit" disabled={connecting} className="mt-4 flex w-full items-center justify-center gap-2 bg-[#1b1b19] py-4 text-[11px] font-bold uppercase tracking-[0.13em] text-white hover:bg-[#e75b36] disabled:opacity-50">{connecting ? "Vérification…" : "Déverrouiller"}<ChevronRight size={15} /></button>
-                  <p className="mt-5 bg-[#f2f0ea] p-3 text-[11px] leading-5 text-[#777269]">Mot de passe initial : <code className="font-semibold text-[#1b1b19]">admin123</code><br />Personnalisable avec la variable serveur <code>ADMIN_PASSWORD</code>.</p>
                 </motion.form>
               </div>
             ) : (
