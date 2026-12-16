@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "NOVA — Tech, mode & essentiels",
+  title: "Je m'offre — Tech, mode & essentiels",
   description: "Housses iPhone, smartphones, vêtements et chaussures : une sélection moderne pour le quotidien.",
 };
 
